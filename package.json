@@ -1,0 +1,27 @@
+{
+  "name": "skip-deps-cli",
+  "version": "1.0.0",
+  "description": "A CLI tool to copy projects while skipping dependencies (node_modules, venv, target, etc.)",
+  "main": "index.js",
+  "bin": {
+    "skip-deps": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "backup",
+    "copy",
+    "dependencies",
+    "node_modules",
+    "cli",
+    "project-backup"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1"
+  }
+}
